@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160b2c">
+  <title>Video — AMINE</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+  <div class="cerchio-sfondo" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html"><img src="logo.svg" alt="" class="header-logo"> AMINE</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Apri il menu"><span></span><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Navigazione principale">
+      <a href="index.html">Home</a><a href="video.html" aria-current="page">Video</a><a href="setup.html">Setup</a><a href="risorse.html">Risorse</a><a href="community.html">Community</a><a href="chi-sono.html">Chi sono</a><a href="shop.html">Shop</a><a href="collabora.html">Collabora</a>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <span class="section-label">AMINE / VIDEO</span>
+      <h1>VIDEO <span>& PLAYLIST</span></h1>
+      <p>Ultime uscite, tutorial e momenti dal canale. Inserisci gli ID dei video in <code>script.js</code> per attivare i player.</p>
+    </section>
+    <section class="featured-video glass-panel" data-video-card data-video-index="0">
+      <div class="video-frame featured-frame">
+        <iframe title="Ultimo video AMINE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen hidden></iframe>
+        <div class="video-placeholder"><span>ULTIMA USCITA</span><strong>Player video in arrivo</strong><small>Configura l'ID del video in script.js</small></div>
+      </div>
+      <div class="featured-copy">
+        <span class="section-label">ULTIMO VIDEO USCITO</span>
+        <h2 data-video-title>Ultimo video — titolo da inserire</h2>
+        <p>Il titolo e la durata verranno aggiornati quando completi i dati in <code>script.js</code>.</p>
+        <span class="duration" data-video-duration>Durata da inserire</span>
+      </div>
+    </section>
+    <section class="page-section">
+      <div class="section-heading">
+        <span class="section-label">ARCHIVIO</span>
+        <h2>ESPLORA I <span>VIDEO</span></h2>
+        <p>Filtra la raccolta per tipologia. Titoli e durate sono segnaposto finché non aggiungi i video reali.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtra i video">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tutti</button>
+        <button class="filter-button" type="button" data-filter="tutorial" aria-pressed="false">Tutorial</button>
+        <button class="filter-button" type="button" data-filter="vlog" aria-pressed="false">Vlog</button>
+        <button class="filter-button" type="button" data-filter="popular" aria-pressed="false">Popolari</button>
+      </div>
+      <div class="video-grid library-grid">
+        <article class="video-card" data-video-card data-video-index="1" data-category="tutorial">
+          <div class="video-frame"><iframe title="Video AMINE 1" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>01</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+        <article class="video-card" data-video-card data-video-index="2" data-category="vlog">
+          <div class="video-frame"><iframe title="Video AMINE 2" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>02</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+        <article class="video-card" data-video-card data-video-index="3" data-category="popular">
+          <div class="video-frame"><iframe title="Video AMINE 3" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>03</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+        <article class="video-card" data-video-card data-video-index="4" data-category="tutorial">
+          <div class="video-frame"><iframe title="Video AMINE 4" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>04</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+        <article class="video-card" data-video-card data-video-index="5" data-category="vlog">
+          <div class="video-frame"><iframe title="Video AMINE 5" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>05</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+        <article class="video-card" data-video-card data-video-index="6" data-category="popular">
+          <div class="video-frame"><iframe title="Video AMINE 6" loading="lazy" allowfullscreen hidden></iframe><div class="video-placeholder"><span>06</span><strong>Video in arrivo</strong><small>Inserisci l'ID in script.js</small></div></div>
+          <h3 data-video-title>Titolo da inserire</h3><span class="duration" data-video-duration>Durata da inserire</span>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>© AMINE · <a href="https://www.youtube.com/@aminMEF1" target="_blank" rel="noopener noreferrer">CANALE YOUTUBE ↗</a></footer>
+</body>
+</html>
