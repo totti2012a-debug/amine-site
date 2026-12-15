@@ -1,6 +1,11 @@
 # AMINE
 
-Sito statico in italiano, pronto per GitHub Pages. La navigazione collega la home alle pagine Video, Setup, Risorse, Community, Chi sono, Shop e Collabora.
+Sito statico in italiano, pubblicato con GitHub Pages.
+
+- **Sito:** https://totti2012a-debug.github.io/amine-site/
+- **Repository:** https://github.com/totti2012a-debug/amine-site
+
+Le modifiche pubblicate sul branch `main` si riflettono sul sito dopo il nuovo deploy automatico di GitHub Pages.
 
 ## Personalizzazione
 
@@ -10,11 +15,8 @@ Sito statico in italiano, pronto per GitHub Pages. La navigazione collega la hom
 - Il sondaggio della pagina Community salva solo la preferenza nel browser locale: non raccoglie né mostra voti globali.
 - I moduli inviano i dati a `totti2012a@gmail.com` tramite FormSubmit solo dopo il consenso. Il destinatario dovrà confermare FormSubmit al primo invio. L'indirizzo destinatario è visibile nel codice del sito; non inserire dati sensibili.
 
-## Pubblicazione con GitHub Pages
+## Pagine
 
-1. Crea su GitHub un nuovo repository pubblico, ad esempio `amine-site`.
-2. Carica **tutti i file contenuti in questa cartella** nella radice del repository, inclusi i sette file HTML aggiuntivi e `pages.css`.
-3. In **Settings → Pages**, seleziona **Deploy from a branch**, scegli `main` e `/ (root)`, quindi salva.
-4. Attendi il completamento della pubblicazione; GitHub mostrerà l'indirizzo del sito nella stessa pagina.
+La navigazione collega la home alle pagine Video, Setup, Risorse, Community, Chi sono, Shop e Collabora.
 
 I moduli richiedono una connessione HTTPS. Per una verifica locale, usa `Avvia anteprima.bat` nella cartella `Amine-Anteprima`; non aprire direttamente i file HTML se vuoi provare l'invio del modulo.
