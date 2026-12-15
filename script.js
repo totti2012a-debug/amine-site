@@ -12,7 +12,7 @@ const VIDEOS = [
 // Aggiungi gli URL dei profili che vuoi rendere cliccabili.
 const SOCIAL_LINKS = {
   instagram: "",
-  tiktok: "",
+  tiktok: "https://www.tiktok.com/@idonthavename309?is_from_webapp=1&sender_device=pc",
   discord: "https://discord.com/users/1489988213195145369",
   twitch: "",
 };
