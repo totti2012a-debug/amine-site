@@ -208,3 +208,41 @@ document.querySelectorAll("form[data-formsubmit]").forEach((form) => {
     }
   });
 });
+
+const noticeKey = "amine-preview-notice-seen";
+let showPreviewNotice = true;
+try {
+  showPreviewNotice = window.sessionStorage.getItem(noticeKey) !== "1";
+  if (showPreviewNotice) window.sessionStorage.setItem(noticeKey, "1");
+} catch {
+  showPreviewNotice = true;
+}
+
+if (showPreviewNotice) {
+  const notice = document.createElement("aside");
+  notice.className = "preview-notice";
+  notice.setAttribute("role", "status");
+  notice.setAttribute("aria-live", "polite");
+
+  const copy = document.createElement("div");
+  copy.className = "preview-notice-copy";
+  const title = document.createElement("strong");
+  title.textContent = "SITO IN SVILUPPO";
+  const message = document.createElement("span");
+  message.textContent = "Questa è un'anteprima del sito AMINE.";
+  copy.append(title, message);
+
+  const closeButton = document.createElement("button");
+  closeButton.type = "button";
+  closeButton.setAttribute("aria-label", "Chiudi avviso");
+  closeButton.textContent = "×";
+  notice.append(copy, closeButton);
+  document.body.append(notice);
+
+  const dismiss = () => notice.remove();
+  const dismissTimer = window.setTimeout(dismiss, 10000);
+  closeButton.addEventListener("click", () => {
+    window.clearTimeout(dismissTimer);
+    dismiss();
+  });
+}

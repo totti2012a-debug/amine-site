@@ -7,6 +7,8 @@ Sito statico in italiano, pubblicato con GitHub Pages.
 
 Le modifiche pubblicate sul branch `main` si riflettono sul sito dopo il nuovo deploy automatico di GitHub Pages.
 
+All'apertura del sito compare un avviso “Sito in sviluppo — Questa è un'anteprima del sito AMINE.”, che si chiude da solo dopo 10 secondi o con il pulsante ×.
+
 ## Personalizzazione
 
 - In `script.js`, inserisci gli ID YouTube (11 caratteri) e i titoli/durate reali nell'array `VIDEOS`.

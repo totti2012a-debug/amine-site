@@ -177,6 +177,12 @@
 .bio-link.youtube-link .bio-link-icon { background: rgba(255,0,51,.2); }
 .bio-home-link { display: block; width: fit-content; margin: 21px auto 0; color: #d9c4f4; font-size: 11px; text-decoration: none; }
 .bio-home-link:hover { color: #fff; }
+.preview-notice { position: fixed; right: 16px; bottom: 18px; z-index: 100; width: min(440px,calc(100vw - 32px)); padding: 14px 14px 14px 18px; display: flex; align-items: center; gap: 16px; border: 1px solid rgba(208,174,255,.5); border-radius: 14px; background: rgba(25,12,43,.96); color: #fff; box-shadow: 0 12px 38px rgba(0,0,0,.4),0 0 24px rgba(157,93,222,.18); backdrop-filter: blur(14px); }
+.preview-notice-copy { display: grid; flex: 1; gap: 4px; }
+.preview-notice-copy strong { color: #e0caff; font-size: 11px; letter-spacing: .12em; }
+.preview-notice-copy span { color: #eee5f7; font-size: 13px; line-height: 1.45; }
+.preview-notice button { width: 32px; height: 32px; flex: 0 0 auto; border: 1px solid rgba(222,194,255,.22); border-radius: 9px; background: rgba(255,255,255,.06); color: white; font: inherit; font-size: 20px; cursor: pointer; }
+.preview-notice button:hover { border-color: #bd89ff; background: rgba(189,137,255,.15); }
 
 @media (max-width: 900px) {
   .nav-links { gap: 12px; }
