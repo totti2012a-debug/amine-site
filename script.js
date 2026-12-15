@@ -38,6 +38,14 @@ document.querySelectorAll("[data-video-card]").forEach((card, fallbackIndex) => 
   if (placeholder) placeholder.hidden = true;
 });
 
+const latestVideoLink = document.querySelector("[data-latest-video]");
+if (latestVideoLink && /^[\w-]{11}$/.test(VIDEOS[0].id)) {
+  latestVideoLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(VIDEOS[0].id)}`;
+  latestVideoLink.setAttribute("aria-label", `Guarda il video: ${VIDEOS[0].title}`);
+  const latestVideoDescription = latestVideoLink.querySelector("small");
+  if (latestVideoDescription) latestVideoDescription.textContent = "Guarda l'ultimo video";
+}
+
 for (const [platform, url] of Object.entries(SOCIAL_LINKS)) {
   const link = document.querySelector(`[data-social="${platform}"]`);
   if (!link) continue;

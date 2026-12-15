@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160b2c">
+  <title>Proponi un video — AMINE</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <div class="cerchio-sfondo" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html"><img src="logo.svg" alt="" class="header-logo"> AMINE</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Apri il menu"><span></span><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Navigazione principale">
+      <a href="index.html">Home</a><a href="video.html">Video</a><a href="setup.html">Setup</a><a href="risorse.html">Risorse</a><a href="community.html">Community</a><a href="chi-sono.html">Chi sono</a><a href="shop.html">Shop</a><a href="collabora.html">Collabora</a>
+      <details class="nav-dropdown"><summary>Altro</summary><div class="nav-dropdown-menu"><a href="supporter.html">Supporter</a><a href="idee.html" aria-current="page">Proponi un video</a><a href="faq.html">FAQ</a><a href="blog.html">Dietro le quinte</a><a href="link.html">Link in bio</a></div></details>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <span class="section-label">AMINE / IDEE DELLA COMMUNITY</span>
+      <h1>PROPONI UN <span>VIDEO</span></h1>
+      <p>Hai un'idea per un video o una sfida? Inviamela: la proposta arriva via email e non viene pubblicata automaticamente.</p>
+    </section>
+    <section class="idea-layout page-section">
+      <form class="contact-form glass-panel" data-formsubmit action="https://formsubmit.co/totti2012a@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Nuova idea video per AMINE">
+        <input type="hidden" name="_template" value="table">
+        <h2>La tua proposta</h2>
+        <label for="idea-nickname">Nickname<input id="idea-nickname" name="nickname" autocomplete="nickname" maxlength="40" required placeholder="Come vuoi essere chiamato"></label>
+        <label for="idea-category">Categoria
+          <select id="idea-category" name="categoria" required><option value="" selected disabled>Seleziona una categoria</option><option>Tutorial</option><option>Gameplay</option><option>Vlog</option><option>Sfida</option><option>Altro</option></select>
+        </label>
+        <label for="idea-description">Idea o sfida<textarea id="idea-description" name="proposta" rows="5" maxlength="1200" required placeholder="Descrivi la tua idea (max 1200 caratteri)"></textarea></label>
+        <label class="consent-row"><input type="checkbox" name="consenso" value="Accettato" required><span>Acconsento a inviare nickname, categoria e proposta a AMINE via email. Non inserire dati personali o sensibili.</span></label>
+        <button class="primary-button" type="submit">Invia proposta <span aria-hidden="true">→</span></button>
+        <p class="form-note" data-form-status role="status" aria-live="polite"></p>
+      </form>
+      <aside class="idea-note glass-panel"><span class="section-label">COME FUNZIONA</span><h2>La tua idea, la scelta di AMINE</h2><p>Le proposte vengono lette privatamente. L'invio non garantisce che l'idea venga realizzata o pubblicata.</p><p>Il modulo usa FormSubmit: al primo invio il destinatario potrebbe dover confermare il servizio.</p></aside>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><span class="section-label">AGGIORNAMENTI</span><h2>IDEE IN <span>LAVORAZIONE</span></h2><p>Qui verranno inserite solo proposte approvate e autorizzate. Al momento non sono state aggiunte idee specifiche.</p></div>
+      <div class="idea-board">
+        <article class="idea-card glass-panel"><span class="category-tag">SLOT DISPONIBILE</span><h3>Proposta approvata da aggiungere</h3><p>Inserisci una descrizione pubblicabile dopo aver approvato l'idea.</p></article>
+        <article class="idea-card glass-panel"><span class="category-tag">SLOT DISPONIBILE</span><h3>Proposta approvata da aggiungere</h3><p>Inserisci una descrizione pubblicabile dopo aver approvato l'idea.</p></article>
+        <article class="idea-card glass-panel"><span class="category-tag">SLOT DISPONIBILE</span><h3>Proposta approvata da aggiungere</h3><p>Inserisci una descrizione pubblicabile dopo aver approvato l'idea.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>© AMINE · <a href="https://www.youtube.com/@aminMEF1" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></footer>
+</body>
+</html>

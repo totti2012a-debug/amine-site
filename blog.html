@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160b2c">
+  <title>Dietro le quinte — AMINE</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <div class="cerchio-sfondo" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html"><img src="logo.svg" alt="" class="header-logo"> AMINE</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Apri il menu"><span></span><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Navigazione principale">
+      <a href="index.html">Home</a><a href="video.html">Video</a><a href="setup.html">Setup</a><a href="risorse.html">Risorse</a><a href="community.html">Community</a><a href="chi-sono.html">Chi sono</a><a href="shop.html">Shop</a><a href="collabora.html">Collabora</a>
+      <details class="nav-dropdown"><summary>Altro</summary><div class="nav-dropdown-menu"><a href="supporter.html">Supporter</a><a href="idee.html">Proponi un video</a><a href="faq.html">FAQ</a><a href="blog.html" aria-current="page">Dietro le quinte</a><a href="link.html">Link in bio</a></div></details>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <span class="section-label">AMINE / RETROSCENA</span>
+      <h1>DIETRO LE <span>QUINTE</span></h1>
+      <p>Appunti, aggiornamenti e momenti dal set. Le date, le immagini e i racconti sono segnaposto finché non aggiungi contenuti reali.</p>
+    </section>
+    <section class="newsletter-box glass-panel">
+      <div class="newsletter-copy"><span class="section-label">NEWSLETTER VIP</span><h2>Ricevi gli aggiornamenti</h2><p>Questa richiesta viene inviata via email all'autore. Non è ancora collegata a una lista automatica: l'iscrizione non è confermata finché non configuri un servizio newsletter.</p></div>
+      <form class="newsletter-form" data-formsubmit action="https://formsubmit.co/totti2012a@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Richiesta iscrizione newsletter AMINE">
+        <input type="hidden" name="_template" value="table">
+        <label for="newsletter-email">La tua email<input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="nome@email.it"></label>
+        <label class="consent-row"><input type="checkbox" name="consenso" value="Accettato" required><span>Acconsento a inviare il mio indirizzo email a AMINE per questa richiesta. Non verrà aggiunto automaticamente a una mailing list.</span></label>
+        <button class="primary-button" type="submit">Invia richiesta <span aria-hidden="true">→</span></button>
+        <p class="form-note" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="page-section">
+      <div class="section-heading"><span class="section-label">DAL DIARIO</span><h2>ULTIMI <span>AGGIORNAMENTI</span></h2><p>Aggiungi qui racconti e foto del backstage. Nessun retroscena è stato inventato.</p></div>
+      <div class="journal-list">
+        <article class="journal-card glass-panel"><div class="backstage-placeholder" role="img" aria-label="Spazio per una foto del backstage">Foto backstage da aggiungere</div><div class="journal-copy"><span class="journal-date">DATA DA INSERIRE</span><h2>Un nuovo video prende forma</h2><p>Inserisci un breve racconto autentico della preparazione o delle riprese.</p></div></article>
+        <article class="journal-card glass-panel"><div class="backstage-placeholder" role="img" aria-label="Spazio per una foto del set">Foto del set da aggiungere</div><div class="journal-copy"><span class="journal-date">DATA DA INSERIRE</span><h2>Un momento dal set</h2><p>Aggiungi una foto e un aggiornamento che vuoi condividere con chi segue il canale.</p></div></article>
+        <article class="journal-card glass-panel"><div class="backstage-placeholder" role="img" aria-label="Spazio per una foto o un appunto">Contenuto da aggiungere</div><div class="journal-copy"><span class="journal-date">DATA DA INSERIRE</span><h2>Appunti e novità</h2><p>Completa questo spazio con novità reali e una data verificata.</p></div></article>
+      </div>
+    </section>
+  </main>
+  <footer>© AMINE · <a href="https://www.youtube.com/@aminMEF1" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></footer>
+</body>
+</html>
